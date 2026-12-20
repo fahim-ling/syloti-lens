@@ -64,12 +64,14 @@ git status
 
 ## Researcher & Links
 
-- **Lead Researcher:** Fahim Ahmed (`fahim-ling`) · [ORCID: 0009-0001-5383-1081](https://orcid.org/0009-0001-5383-1081)
+- **Researcher:** Fahim Ahmed (`fahim-ling`)
+- **ORCID:** [0009-0001-5383-1081](https://orcid.org/0009-0001-5383-1081)
 - **Website:** [sylhex.pages.dev](https://sylhex.pages.dev/)
 - **Project Page:** [fahim-ling.github.io/syloti-nagri-punctuation-stylometry](https://fahim-ling.github.io/syloti-nagri-punctuation-stylometry/)
 - **Workbench:** [SYLHEX Research](https://sylhex-research.ai.studio)
 - **Portfolio:** [fahim-ling.github.io](https://fahim-ling.github.io)
-- **GitHub:** [github.com/fahim-ling](https://github.com/fahim-ling) · **Hugging Face:** [huggingface.co/fahim-ling](https://huggingface.co/fahim-ling)
+- **GitHub:** [github.com/fahim-ling](https://github.com/fahim-ling)
+- **Hugging Face:** [huggingface.co/fahim-ling](https://huggingface.co/fahim-ling)
 
 ## Citation
 
