@@ -3,53 +3,117 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="google-site-verification" content="RtCUeAAz97RJqKwtfcLMQ8qQmFhyTLaxOjizZgShmLY" />
-  <title>Syloti Nagri Punctuation &amp; Stylometry | Unicode &amp; Puthi Reference · SYLHEX Research</title>
-  <meta name="description" content="Public Unicode and stylometric reference for seven historical Syloti Nagri Puthi punctuation marks (U+A828–U+A82B, U+2055, U+0964, U+0965), prosodic segmentation, and Sylheti NLP by Fahim Ahmed (fahim-ling)." />
-  <meta name="keywords" content="Syloti Nagri, Sylheti NLP, Flower Punctuation, Ful Dari, Puthi literature, Unicode normalization, Syloti Nagri Poetry Mark, Stylometry, fahim-ling, SYLHEX Research" />
-  <meta name="author" content="fahim-ling" />
-  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#09090b" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'unsafe-inline'; img-src 'self' data:; script-src 'self' 'unsafe-inline'; base-uri 'self'; form-action 'none';" />
 
+  <title>SylotiLens — Syloti Nagri Punctuation, Stylometry &amp; OpenType Rendering | fahim-ling</title>
+  <meta name="description" content="SylotiLens (syloti-nagri-lab) by Fahim Ahmed (fahim-ling): ongoing, evidence-paced research into Syloti Nagri punctuation (U+A828–U+A82B, known in Puthi culture as flower punctuation / phul, alongside ⁕, ।, ॥), Unicode standards, and stylometry for low-resource Sylheti NLP, paired with OpenType rendering diagnostics &amp; tooling." />
+  <meta name="keywords" content="SylotiLens, Syloti Nagri, Sylheti NLP, Puthi punctuation, flower punctuation, phul, Ful Dari, OpenType shaping, Hasanta U+A806, U+A82C, Unicode normalization, Stylometry, SYLHEX Research, fahim-ling" />
+  <meta name="author" content="Fahim Ahmed (fahim-ling)" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+  <link rel="canonical" href="https://fahim-ling.github.io/syloti-nagri-lab/" />
+  <link rel="sitemap" type="application/xml" title="Sitemap" href="sitemap.xml" />
+  <meta name="google-site-verification" content="UE-wr-wIrMkLze7ZKPHRCZxInasVbBSgW3V9GmyU5hs" />
+
+  <!-- Custom SVG Favicon matching the fahim-ling ecosystem (neutral dark + restrained emerald accent) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111114'/%3E%3Cpolygon points='32,6 54,19 54,45 32,58 10,45 10,19' fill='none' stroke='%2334d399' stroke-width='2.5'/%3E%3Cpath d='M42 16 C30 18 22 28 20 42 L16 48 L22 44 C34 42 42 32 42 16 Z' fill='none' stroke='%236ee7b7' stroke-width='2.5' stroke-linejoin='round'/%3E%3Ccircle cx='33' cy='25' r='2.5' fill='%23f4f4f5'/%3E%3Ccircle cx='28' cy='33' r='2.5' fill='%2334d399'/%3E%3C/svg%3E" />
+
+  <!-- Academic & Citation Metadata -->
+  <meta name="citation_title" content="SylotiLens: Historical Punctuation and Scribal Stylometry in Syloti Nagri with OpenType Rendering Diagnostics &amp; Tooling" />
+  <meta name="citation_author" content="Ahmed, Fahim" />
+  <meta name="citation_publication_date" content="2026/12/21" />
+
+  <!-- Open Graph & Twitter Metadata -->
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Syloti Nagri Punctuation &amp; Stylometry | SYLHEX Research" />
-  <meta property="og:description" content="Unicode specification, prosodic roles, and non-destructive normalization baselines for historical Syloti Nagri punctuation marks in Puthi manuscripts." />
-  <meta property="og:url" content="https://fahim-ling.github.io/syloti-nagri-punctuation-stylometry/" />
+  <meta property="og:site_name" content="Fahim Ahmed (fahim-ling)" />
+  <meta property="og:title" content="SylotiLens — Syloti Nagri Punctuation &amp; OpenType Rendering" />
+  <meta property="og:description" content="Dual-track reference combining 7-mark historical Puthi punctuation specs (CC BY-NC 4.0) with OpenType rendering diagnostics and tooling (Apache 2.0)." />
+  <meta property="og:url" content="https://fahim-ling.github.io/syloti-nagri-lab/" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="SylotiLens (syloti-nagri-lab)" />
+  <meta name="twitter:description" content="Historical Syloti Nagri punctuation, scribal stylometry, and OpenType rendering regression diagnostics." />
 
-  <link rel="canonical" href="https://fahim-ling.github.io/syloti-nagri-punctuation-stylometry/" />
-
+  <!-- Structured Data (JSON-LD) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "CreativeWork",
-    "name": "Syloti Nagri Punctuation and Stylometry",
-    "description": "Public Unicode and linguistic reference studying historical Syloti Nagri Puthi punctuation marks (U+A828–U+A82B, U+2055, U+0964, U+0965), prosodic segmentation, and low-resource Sylheti NLP.",
-    "url": "https://fahim-ling.github.io/syloti-nagri-punctuation-stylometry/",
-    "license": "https://creativecommons.org/licenses/by-nc/4.0/",
-    "author": {
-      "@type": "Person",
-      "name": "fahim-ling",
-      "identifier": "https://orcid.org/0009-0001-5383-1081",
-      "url": "https://fahim-ling.github.io",
-      "sameAs": [
-        "https://github.com/fahim-ling",
-        "https://huggingface.co/fahim-ling",
-        "https://orcid.org/0009-0001-5383-1081"
-      ]
-    }
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://fahim-ling.github.io/#website",
+        "name": "Fahim Ahmed (fahim-ling)",
+        "alternateName": ["fahim-ling", "SYLHEX Research"],
+        "url": "https://fahim-ling.github.io/",
+        "publisher": { "@id": "https://fahim-ling.github.io/#person" }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://fahim-ling.github.io/syloti-nagri-lab/#webpage",
+        "url": "https://fahim-ling.github.io/syloti-nagri-lab/",
+        "name": "SylotiLens — Syloti Nagri Punctuation, Stylometry & OpenType Rendering",
+        "isPartOf": { "@id": "https://fahim-ling.github.io/#website" },
+        "about": { "@id": "https://fahim-ling.github.io/syloti-nagri-lab/#research" },
+        "datePublished": "2026-12-21",
+        "dateModified": "2026-12-21"
+      },
+      {
+        "@type": "Person",
+        "@id": "https://fahim-ling.github.io/#person",
+        "name": "Fahim Ahmed",
+        "alternateName": ["fahim-ling"],
+        "jobTitle": "Independent Researcher",
+        "email": "mailto:contact.fahim.ling@gmail.com",
+        "url": "https://fahim-ling.github.io/",
+        "sameAs": [
+          "https://sylhex.pages.dev/",
+          "https://sylhex-research.ai.studio",
+          "https://github.com/fahim-ling",
+          "https://huggingface.co/fahim-ling",
+          "https://www.linkedin.com/in/fahim-ling",
+          "https://orcid.org/0009-0001-5383-1081"
+        ],
+        "knowsAbout": [
+          "Syloti Nagri",
+          "Sylheti NLP",
+          "Historical Punctuation",
+          "Scribal Stylometry",
+          "OpenType Font Shaping",
+          "Unicode Normalization"
+        ]
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "@id": "https://fahim-ling.github.io/syloti-nagri-lab/#research",
+        "headline": "SylotiLens: Historical Punctuation and Scribal Stylometry in Syloti Nagri with OpenType Rendering Diagnostics & Tooling",
+        "name": "SylotiLens",
+        "description": "Dual-track framework pairing a 7-mark historical Puthi punctuation specification (CC BY-NC 4.0) with an Apache 2.0 OpenType rendering regression test suite for Syloti Nagri.",
+        "url": "https://fahim-ling.github.io/syloti-nagri-lab/",
+        "sameAs": "https://github.com/fahim-ling/syloti-nagri-lab",
+        "version": "1.0.0",
+        "datePublished": "2026-12-21",
+        "inLanguage": ["en", "syl"],
+        "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "author": { "@id": "https://fahim-ling.github.io/#person" }
+      }
+    ]
   }
   </script>
 
   <style>
+    /* Crisp neutral dark surfaces; emerald (#34d399) is strictly an accent */
     :root {
-      --bg: #051512;
-      --surface: rgba(10, 32, 27, 0.86);
-      --surface-alt: rgba(14, 42, 36, 0.72);
-      --border: rgba(52, 211, 153, 0.16);
-      --border-strong: rgba(52, 211, 153, 0.28);
-      --text: #e6f2ee;
-      --muted: #9bb8af;
+      --bg: #09090b;
+      --surface: #111114;
+      --surface-alt: #18181c;
+      --border: #27272a;
+      --border-strong: #3f3f46;
+      --text: #f4f4f5;
+      --text-secondary: #d4d4d8;
+      --muted: #a1a1aa;
       --accent: #34d399;
-      --accent-soft: rgba(52, 211, 153, 0.10);
+      --accent-hover: #6ee7b7;
+      --radius: 10px;
     }
 
     * {
@@ -59,10 +123,10 @@
     body {
       margin: 0;
       padding: 0;
-      background: radial-gradient(circle at top center, #08231d 0%, var(--bg) 55%);
+      background-color: var(--bg);
       color: var(--text);
-      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Syloti Nagri", "Noto Sans Bengali", "Noto Sans Devanagari", sans-serif;
-      line-height: 1.68;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Syloti Nagri", "Noto Sans Bengali", "Noto Sans Devanagari", sans-serif;
+      line-height: 1.66;
       -webkit-font-smoothing: antialiased;
     }
 
@@ -72,127 +136,157 @@
     }
 
     a:hover {
+      color: var(--accent-hover);
       text-decoration: underline;
     }
 
+    code, pre {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    code {
+      background: #1c1c21;
+      color: #e4e4e7;
+      padding: 0.11rem 0.36rem;
+      border-radius: 5px;
+      border: 1px solid #2e2e35;
+      font-size: 0.84em;
+    }
+
     .container {
-      max-width: 880px;
+      max-width: 860px;
       margin: 0 auto;
-      padding: 2rem 1.2rem 3.5rem;
+      padding: 2rem 1rem 3rem;
     }
 
     header {
-      margin-bottom: 1.9rem;
       padding-bottom: 1.5rem;
       border-bottom: 1px solid var(--border);
+      margin-bottom: 1.6rem;
     }
 
-    .badges {
+    .meta-strip {
       display: flex;
-      flex-wrap: nowrap;
       align-items: center;
-      gap: 0.4rem;
-      margin-bottom: 0.95rem;
+      flex-wrap: nowrap;
+      gap: 0.55rem;
       overflow-x: auto;
       white-space: nowrap;
       scrollbar-width: none;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.74rem;
+      color: var(--muted);
+      margin-bottom: 1rem;
+      padding-bottom: 2px;
     }
 
-    .badges::-webkit-scrollbar {
+    .meta-strip::-webkit-scrollbar {
       display: none;
     }
 
-    .badge {
-      display: inline-block;
-      flex-shrink: 0;
-      font-size: 0.72rem;
-      font-weight: 600;
-      padding: 0.22rem 0.58rem;
-      border-radius: 999px;
-      background: var(--accent-soft);
+    .meta-strip strong {
       color: var(--accent);
-      border: 1px solid var(--border);
+      font-weight: 600;
+    }
+
+    .meta-sep {
+      color: #3f3f46;
+      user-select: none;
     }
 
     h1 {
-      margin: 0 0 0.6rem;
-      font-size: clamp(1.65rem, 4vw, 2.25rem);
-      line-height: 1.2;
-      letter-spacing: -0.015em;
+      margin: 0 0 0.45rem;
+      font-size: clamp(1.75rem, 4.4vw, 2.35rem);
+      line-height: 1.18;
+      letter-spacing: -0.025em;
       color: #ffffff;
     }
 
     .subtitle {
+      margin: 0 0 0.9rem;
+      font-size: clamp(0.95rem, 2.3vw, 1.06rem);
+      color: var(--accent);
+      font-weight: 500;
+    }
+
+    .lead {
       margin: 0;
-      color: var(--muted);
-      font-size: 1rem;
+      font-size: 0.96rem;
+      color: var(--text-secondary);
+      max-width: 740px;
     }
 
-    .notice {
-      margin: 1.35rem 0 0;
-      padding: 0.9rem 1.1rem;
-      border-radius: 10px;
-      background: rgba(52, 211, 153, 0.04);
+    h2 {
+      font-size: 1.12rem;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      color: #ffffff;
+      margin: 2rem 0 0.85rem;
+      padding-bottom: 0.4rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 0.85rem;
+    }
+
+    .card {
+      background: var(--surface);
       border: 1px solid var(--border);
-      border-left: 3px solid var(--accent);
-      font-size: 0.92rem;
-      color: var(--muted);
+      border-radius: var(--radius);
+      padding: 1rem 1.08rem;
     }
 
-    .notice strong {
+    .card h3 {
+      margin: 0 0 0.38rem;
+      font-size: 0.93rem;
       color: #ffffff;
       font-weight: 600;
     }
 
-    section {
-      margin-top: 2.15rem;
+    .card p {
+      margin: 0;
+      font-size: 0.9rem;
+      color: var(--text-secondary);
     }
 
-    h2 {
-      font-size: 1.2rem;
-      margin: 0 0 0.85rem;
-      color: #ffffff;
+    .note-band {
+      margin-top: 1.1rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
       border-left: 3px solid var(--accent);
-      padding-left: 0.65rem;
-      letter-spacing: -0.01em;
+      border-radius: 0 var(--radius) var(--radius) 0;
+      padding: 0.88rem 1.05rem;
+      font-size: 0.9rem;
+      color: var(--text-secondary);
     }
 
-    p {
-      margin: 0 0 0.95rem;
-      color: var(--text);
-    }
-
-    ul {
-      margin: 0.4rem 0 1rem;
-      padding-left: 1.25rem;
-    }
-
-    li {
-      margin-bottom: 0.45rem;
+    .note-band strong {
+      color: #ffffff;
     }
 
     .table-wrap {
-      width: 100%;
       overflow-x: auto;
       border: 1px solid var(--border);
-      border-radius: 12px;
+      border-radius: var(--radius);
       background: var(--surface);
-      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.22);
-      margin-top: 0.8rem;
     }
 
     table {
       width: 100%;
       border-collapse: collapse;
-      min-width: 620px;
-      font-size: 0.91rem;
+      min-width: 600px;
+      font-size: 0.88rem;
+      text-align: left;
     }
 
     th, td {
-      padding: 0.75rem 0.9rem;
-      text-align: left;
+      padding: 0.68rem 0.82rem;
       border-bottom: 1px solid var(--border);
       vertical-align: top;
+      color: var(--text-secondary);
     }
 
     th {
@@ -207,116 +301,166 @@
     }
 
     .glyph {
-      font-size: 1.35rem;
+      font-size: 1.28rem;
       text-align: center;
       color: var(--accent);
       font-weight: 700;
       white-space: nowrap;
     }
 
-    code, pre {
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-    }
-
-    code {
-      background: var(--accent-soft);
-      color: var(--accent);
-      padding: 0.1rem 0.36rem;
-      border-radius: 5px;
-      font-size: 0.85em;
-    }
-
-    pre {
-      margin: 0.85rem 0 0;
-      padding: 1rem 1.1rem;
+    .bibtex-box {
+      position: relative;
       background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 12px;
-      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.22);
+      border-radius: var(--radius);
+      padding: 1rem 1.1rem;
       overflow-x: auto;
-      font-size: 0.84rem;
-      line-height: 1.55;
-      color: #d1fae5;
     }
 
-    .grid-2 {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 0.95rem;
-      margin-top: 0.8rem;
-    }
-
-    .card {
-      background: linear-gradient(180deg, rgba(14, 42, 36, 0.55) 0%, rgba(10, 32, 27, 0.88) 100%);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 1.05rem 1.15rem;
-      box-shadow: 0 4px 18px rgba(0, 0, 0, 0.18);
-    }
-
-    .card h3 {
-      margin: 0 0 0.45rem;
-      font-size: 0.98rem;
-      color: var(--accent);
-      font-weight: 600;
-    }
-
-    .card p {
+    .bibtex-box pre {
       margin: 0;
-      font-size: 0.91rem;
-      color: var(--muted);
+      font-size: 0.81rem;
+      line-height: 1.58;
+      color: #e4e4e7;
+    }
+
+    .copy-btn {
+      position: absolute;
+      top: 0.7rem;
+      right: 0.7rem;
+      background: var(--surface-alt);
+      color: var(--text);
+      border: 1px solid var(--border-strong);
+      border-radius: 6px;
+      padding: 0.28rem 0.65rem;
+      font-size: 0.74rem;
+      font-weight: 600;
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    .copy-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent-hover);
+    }
+
+    /* Proportional 6-column button grid: identical heights, balanced widths & alignment */
+    .actions {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 0.55rem;
+      margin-top: 1.75rem;
+    }
+
+    .btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      height: 42px;
+      padding: 0 0.6rem;
+      border-radius: 8px;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-size: clamp(0.79rem, 2.2vw, 0.86rem);
+      font-weight: 600;
+      text-align: center;
+      white-space: nowrap;
+      transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .btn:hover {
+      border-color: var(--accent);
+      background: #202026;
+      color: #ffffff;
+      text-decoration: none;
+    }
+
+    .btn.primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #09090b;
+    }
+
+    .btn.primary:hover {
+      background: var(--accent-hover);
+      border-color: var(--accent-hover);
+      color: #09090b;
+    }
+
+    .span-full {
+      grid-column: span 6;
+    }
+
+    .span-third {
+      grid-column: span 2;
+    }
+
+    @media (max-width: 560px) {
+      .span-third {
+        grid-column: span 3;
+      }
     }
 
     footer {
-      margin-top: 2.75rem;
-      padding-top: 1.25rem;
+      margin-top: 2.25rem;
+      padding-top: 1rem;
       border-top: 1px solid var(--border);
-      font-size: 0.87rem;
+      font-size: 0.84rem;
       color: var(--muted);
+      line-height: 1.7;
+    }
+
+    @media (min-width: 640px) {
+      .container {
+        padding: 2.5rem 1.25rem 3.25rem;
+      }
     }
   </style>
 </head>
 <body>
-  <main class="container">
+  <div class="container">
     <header>
-      <div class="badges">
-        <span class="badge">Long-Term Research</span>
-        <span class="badge">Sylheti NLP · Unicode</span>
-        <span class="badge">CC BY-NC 4.0</span>
+      <div class="meta-strip" aria-label="Project metadata">
+        <span>Project: <strong>SylotiLens</strong></span>
+        <span class="meta-sep">|</span>
+        <span>Track 1: <strong>CC BY-NC 4.0</strong></span>
+        <span class="meta-sep">|</span>
+        <span>Track 2: <strong>Apache 2.0</strong></span>
+        <span class="meta-sep">|</span>
+        <span>Script: <strong>U+A800–U+A82F</strong></span>
       </div>
-      <h1>Syloti Nagri Punctuation &amp; Stylometry</h1>
-      <p class="subtitle">
-        A long-term linguistic study of historical punctuation marks
-        (<code>꠨</code>, <code>꠩</code>, <code>꠪</code>, <code>꠫</code>, <code>⁕</code>, <code>।</code>, <code>॥</code>)
-        in Syloti Nagri <em>Puthi</em> literature, examining prosodic segmentation, Unicode normalization, and low-resource Sylheti NLP.
-      </p>
 
-      <div class="notice">
-        <strong>Please Note:</strong> This page hosts the public documentation and Unicode reference for an ongoing research program.
-        <strong>Working datasets, annotated manuscript corpora, and unpublished or in-progress papers are intentionally kept private</strong> outside this repository.
-      </div>
+      <h1>SylotiLens: Historical Punctuation &amp; Scribal Stylometry</h1>
+      <p class="subtitle">Syloti Nagri with OpenType Rendering Diagnostics &amp; Tooling</p>
+      <p class="lead">
+        Old <em>Puthi</em> lines carry pauses and refrains that vanish the moment text-cleaning scripts strip out unfamiliar punctuation—including <code>U+A828–U+A82B</code>, officially named <em>Poetry Marks</em> in Unicode but cherished in traditional Sylheti <em>Puthi</em> culture as flower-shaped punctuation (<em>flower punctuation</em> / <em>phul</em>), alongside <code>U+2055</code> (<em>Ful Dari</em>). On modern phones, Syloti Nagri also runs into broken conjuncts and shaky font fallback. Maintained by <strong>Fahim Ahmed</strong> (<code>fahim-ling</code>) under <strong>SYLHEX Research</strong>, this repository keeps the linguistic reference and the rendering test suite side by side—clearly separated by folder and license.
+      </p>
     </header>
 
-    <section aria-labelledby="why">
-      <h2 id="why">Background &amp; Motivation</h2>
-      <p>
-        As a native Sylheti speaker and linguistics student, working with historical <strong>Syloti Nagri <em>Puthi</em> manuscripts</strong> means engaging with a rich oral-literary tradition. In these texts, flower and poetry punctuation marks are not mere visual ornaments—they mark metrical pauses, stanza closures, and shifts in thought or tone across recited verse.
-      </p>
-      <p>
-        In most contemporary NLP workflows, however, non-standard script punctuation is treated as noise and removed during cleaning. Stripping these marks discards valuable prosodic and discourse cues, whereas mixing unnormalized historical symbols into parallel translation corpora introduces alignment noise. By isolating raw manuscript transcriptions from normalized evaluation baselines, both historical scholarship and clean computational modeling remain intact.
-      </p>
-      <ul>
-        <li><strong>Track Unicode behavior</strong> across normalization forms (<code>NFC</code>, <code>NFD</code>, <code>NFKC</code>, <code>NFKD</code>) so Syloti Nagri punctuation renders and tokenizes consistently in modern software.</li>
-        <li><strong>Improve digital readability</strong> for historic Nagri <em>Puthi</em> literature, moving beyond hard-to-parse manuscript scans toward structured, searchable text.</li>
-        <li><strong>Document Sylheti orthographic heritage</strong> for linguists and language technologists through careful, evidence-based curation.</li>
-      </ul>
-    </section>
+    <main>
+      <h2>Two Clean Tracks, One Repository</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Track 1 · <code>schema/</code> (<code>CC BY-NC 4.0</code>)</h3>
+          <p>
+            Documents seven historical Syloti Nagri punctuation marks, tracks Unicode normalization (<code>NFC</code>, <code>NFD</code>, <code>NFKC</code>, <code>NFKD</code>), and stores non-destructive TSV templates while keeping raw manuscript transcriptions untouched.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Track 2 · <code>rendering/</code> (<code>Apache 2.0</code>)</h3>
+          <p>
+            Minimal reproducible test cases for font designers and browser engineers—checking Hasanta conjunct shaping (<code>U+A806</code>, <code>U+A82C</code>), vowel-sign order, and fallback behavior across real devices.
+          </p>
+        </div>
+      </div>
 
-    <section aria-labelledby="inventory">
-      <h2 id="inventory">Target Punctuation Inventory (7 Marks)</h2>
-      <p>
-        Observed script and Unicode facts (<code>[Observed / Source-Backed]</code>) are kept strictly separate from working analytical hypotheses (<code>[Researcher Normalization / Working Hypothesis]</code>).
-      </p>
+      <div class="note-band">
+        <strong>Hasanta Rule:</strong> <code>U+A806</code> and <code>U+A82C</code> are combining/virama signs, never punctuation. Track 1 excludes them from punctuation counts; Track 2 tests them directly as core shaping targets.
+      </div>
+
+      <h2>Seven-Mark Punctuation Reference</h2>
       <div class="table-wrap">
         <table>
           <thead>
@@ -324,116 +468,117 @@
               <th>Glyph</th>
               <th>Name</th>
               <th>Code Point</th>
-              <th>Script / Historical Role</th>
-              <th>Normalization / Working Note</th>
+              <th>Observed Role</th>
+              <th>Working Baseline</th>
             </tr>
           </thead>
           <tbody>
             <tr>
               <td class="glyph">꠨</td>
-              <td>Syloti Nagri Poetry Mark-1</td>
+              <td>Poetry Mark-1 (<em>phul</em>)</td>
               <td><code>U+A828</code></td>
-              <td>Poetry/metrical mark in the Syloti Nagri block (<code>U+A800–U+A82F</code>)</td>
-              <td>Normalizes toward <code>,</code> in standardized MT baselines</td>
+              <td>Minor verse or phrase break</td>
+              <td>Maps toward <code>,</code></td>
             </tr>
             <tr>
               <td class="glyph">꠩</td>
-              <td>Syloti Nagri Poetry Mark-2</td>
+              <td>Poetry Mark-2 (<em>phul</em>)</td>
               <td><code>U+A829</code></td>
-              <td>Poetry/metrical mark in the Syloti Nagri block (<code>U+A800–U+A82F</code>)</td>
-              <td>Normalizes toward <code>,</code> or <code>;</code> in standardized MT baselines</td>
+              <td>Medial verse or list division</td>
+              <td>Maps toward <code>,</code> or <code>;</code></td>
             </tr>
             <tr>
               <td class="glyph">꠪</td>
-              <td>Syloti Nagri Poetry Mark-3</td>
+              <td>Poetry Mark-3 (<em>phul</em>)</td>
               <td><code>U+A82A</code></td>
-              <td>Poetry/metrical mark in the Syloti Nagri block (<code>U+A800–U+A82F</code>)</td>
-              <td>Normalizes toward <code>।</code> in standardized MT baselines</td>
+              <td>Major verse or section pause</td>
+              <td>Maps toward <code>।</code></td>
             </tr>
             <tr>
               <td class="glyph">꠫</td>
-              <td>Syloti Nagri Poetry Mark-4</td>
+              <td>Poetry Mark-4 (<em>phul</em>)</td>
               <td><code>U+A82B</code></td>
-              <td>Poetry/metrical mark in the Syloti Nagri block (<code>U+A800–U+A82F</code>)</td>
-              <td>Normalizes toward <code>।</code> in standardized MT baselines</td>
+              <td>Stanza closure mark</td>
+              <td>Maps toward <code>।</code></td>
             </tr>
             <tr>
               <td class="glyph">⁕</td>
-              <td>Flower Punctuation Mark (<em>Ful Dari</em>)</td>
+              <td>Flower Mark (<em>Ful Dari</em>)</td>
               <td><code>U+2055</code></td>
-              <td>General Punctuation block ornamental/section mark used in <em>Puthi</em> contexts</td>
-              <td>Normalizes toward <code>।</code> in standardized MT baselines</td>
+              <td>Title ornament, <em>dhua</em> refrain &amp; verse split</td>
+              <td>Maps toward <code>।</code></td>
             </tr>
             <tr>
               <td class="glyph">।</td>
-              <td>Devanagari Danda (<em>Dari</em>)</td>
+              <td>Danda (<em>Dari</em>)</td>
               <td><code>U+0964</code></td>
-              <td>Standard Indic sentence/clause boundary mark</td>
-              <td>Main standardized sentence delimiter in normalized NLP text</td>
+              <td>Standard Indic sentence boundary</td>
+              <td>Kept as <code>।</code></td>
             </tr>
             <tr>
               <td class="glyph">॥</td>
-              <td>Devanagari Double Danda (<em>Danda Beri</em>)</td>
+              <td>Double Danda (<em>Danda Beri</em>)</td>
               <td><code>U+0965</code></td>
-              <td>Standard Indic verse/stanza/section boundary mark</td>
-              <td>Major boundary or stanza closure marker</td>
+              <td>Major stanza or section closure</td>
+              <td>Kept as <code>॥</code></td>
             </tr>
           </tbody>
         </table>
       </div>
-    </section>
 
-    <section aria-labelledby="boundaries">
-      <h2 id="boundaries">Repository Boundaries &amp; Data Hygiene</h2>
-      <div class="grid-2">
-        <div class="card">
-          <h3>Public (This Repository)</h3>
-          <p>
-            Open 7-mark Unicode specification (<code>U+A828–U+A82B</code>, <code>U+2055</code>, <code>U+0964</code>, <code>U+0965</code>), project scope, and non-destructive normalization guidelines.
-          </p>
-        </div>
-        <div class="card">
-          <h3>Private (External Storage)</h3>
-          <p>
-            Annotated <em>Puthi</em> corpora, working TSV datasets, draft or unpublished research papers, and private vault backups are intentionally kept private during curation.
-          </p>
-        </div>
+      <h2>Privacy &amp; Storage Split</h2>
+      <div class="card">
+        <p>
+          This public repository holds open specifications (<code>schema/</code>) and reproducible rendering diagnostics (<code>rendering/</code>). Annotated <em>Puthi</em> corpora and working TSV tables stay inside <code>syloti-nagri-lab-db</code> (<code>data/</code>), while cold snapshots and append-only archives stay inside <code>syloti-nagri-lab-vault</code> (<code>backups/</code>).
+        </p>
       </div>
-    </section>
 
-    <section aria-labelledby="roadmap">
-      <h2 id="roadmap">Research Status &amp; Roadmap</h2>
-      <ul>
-        <li><strong>Phase 1 – Foundation <em>(Current)</em>:</strong> Establishing the 7-mark Unicode reference inventory, building non-destructive punctuation guards, and organizing research workflows inside <a href="https://sylhex-research.ai.studio" target="_blank" rel="noopener noreferrer">SYLHEX Research</a>.</li>
-        <li><strong>Phase 2 – Long-Term Curation <em>(Ongoing)</em>:</strong> Incrementally reading and indexing <em>Puthi</em> lines, documenting spacing and prosodic patterns, and verifying consistency across sources.</li>
-        <li><strong>Phase 3 – Open Documentation <em>(Future)</em>:</strong> Publishing curated public benchmark subsets, formal findings, and Unicode/orthography notes once sufficient verified material is ready.</li>
-      </ul>
-    </section>
-
-    <section aria-labelledby="citation">
-      <h2 id="citation">Researcher &amp; Citation</h2>
-      <p>
-        <strong>Lead Researcher:</strong> <code>fahim-ling</code> ·
-        <a href="https://orcid.org/0009-0001-5383-1081" target="_blank" rel="noopener noreferrer">ORCID</a> ·
-        <a href="https://fahim-ling.github.io" target="_blank" rel="noopener noreferrer">Portfolio</a> ·
-        <a href="https://github.com/fahim-ling" target="_blank" rel="noopener noreferrer">GitHub</a> ·
-        <a href="https://huggingface.co/fahim-ling" target="_blank" rel="noopener noreferrer">Hugging Face</a> ·
-        <a href="https://sylhex-research.ai.studio" target="_blank" rel="noopener noreferrer">SYLHEX Research</a>
-      </p>
-      <pre><code>@misc{fahimling_syloti_nagri_punctuation,
-  author       = {fahim-ling},
-  title        = {Syloti Nagri Punctuation and Stylometry: Unicode Reference and Initial Framework},
+      <h2>Citation</h2>
+      <div class="bibtex-box">
+        <button class="copy-btn" type="button" onclick="copyBibtex(this)">Copy BibTeX</button>
+        <pre id="bibtex-code">@misc{ahmed2026sylotilens,
+  author       = {Ahmed, Fahim},
+  title        = {SylotiLens: Historical Punctuation and Scribal Stylometry in Syloti Nagri with OpenType Rendering Diagnostics \&amp; Tooling},
   year         = {2026},
-  howpublished = {\url{https://github.com/fahim-ling/syloti-nagri-punctuation-stylometry}},
-  note         = {Ongoing long-term research under SYLHEX Research}
-}</code></pre>
-    </section>
+  version      = {1.0.0},
+  publisher    = {GitHub},
+  url          = {https://github.com/fahim-ling/syloti-nagri-lab},
+  note         = {SYLHEX Research; ORCID: 0009-0001-5383-1081}
+}</pre>
+      </div>
+
+      <div class="actions">
+        <a class="btn primary span-full" href="https://github.com/fahim-ling/syloti-nagri-lab#readme" target="_blank" rel="noopener noreferrer">Open SylotiLens on GitHub</a>
+        <a class="btn span-third" href="https://sylhex.pages.dev/" target="_blank" rel="noopener noreferrer">SYLHEX Website</a>
+        <a class="btn span-third" href="https://fahim-ling.github.io/" rel="me noopener">Research Portal</a>
+        <a class="btn span-third" href="https://sylhex-research.ai.studio" target="_blank" rel="noopener noreferrer">SYLHEX Research</a>
+        <a class="btn span-third" href="https://orcid.org/0009-0001-5383-1081" target="_blank" rel="me noopener noreferrer">ORCID</a>
+        <a class="btn span-third" href="https://huggingface.co/fahim-ling" target="_blank" rel="me noopener noreferrer">Hugging Face</a>
+        <a class="btn span-third" href="https://www.linkedin.com/in/fahim-ling" target="_blank" rel="me noopener noreferrer">LinkedIn</a>
+      </div>
+    </main>
 
     <footer>
-      <p>
-        Licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener noreferrer">Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)</a> · <code>fahim-ling / SYLHEX Research</code>.
-      </p>
+      Contact: <a href="mailto:contact.fahim.ling@gmail.com">contact.fahim.ling@gmail.com</a> · <a href="https://github.com/fahim-ling/syloti-nagri-lab/issues" target="_blank" rel="noopener noreferrer">GitHub Issues</a> · <a href="https://sylhex.pages.dev/" target="_blank" rel="noopener noreferrer">sylhex.pages.dev</a><br />
+      Track 1 (<code>schema/</code> &amp; docs): <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener noreferrer" target="_blank">CC BY-NC 4.0</a> · Track 2 (<code>rendering/</code>): <a href="https://www.apache.org/licenses/LICENSE-2.0" rel="license noopener noreferrer" target="_blank">Apache License 2.0</a> · Private data: All Rights Reserved · © 2026 Fahim Ahmed (<code>fahim-ling</code>).
     </footer>
-  </main>
+  </div>
+
+  <script>
+    function copyBibtex(btn) {
+      const code = document.getElementById('bibtex-code').innerText;
+      navigator.clipboard.writeText(code).then(function () {
+        btn.textContent = 'Copied';
+        setTimeout(function () {
+          btn.textContent = 'Copy BibTeX';
+        }, 1800);
+      }).catch(function () {
+        btn.textContent = 'Copy failed';
+        setTimeout(function () {
+          btn.textContent = 'Copy BibTeX';
+        }, 1800);
+      });
+    }
+  </script>
 </body>
 </html>
