@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://fahim-ling.github.io/syloti-nagri-lab/sitemap.xml
+Sitemap: https://fahim-ling.github.io/syloti-lens/sitemap.xml

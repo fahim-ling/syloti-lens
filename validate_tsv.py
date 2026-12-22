@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """
-validate_tsv.py — Dual-mode TSV validator for SylotiLens (syloti-nagri-lab & -db).
+validate_tsv.py — Dual-mode TSV validator for SylotiLens (syloti-lens & -db).
 
 What it does:
   Validates all 5 UTF-8 TSV schemas across Track 1 (punctuation) and Track 2 (rendering).
 Why it exists:
   Works seamlessly in both repositories with zero private data:
-    - Private syloti-nagri-lab-db: validates working rows inside data/
-    - Public syloti-nagri-lab: validates open schema headers inside schema/ and rendering/
+    - Private syloti-lens-db: validates working rows inside data/
+    - Public syloti-lens: validates open schema headers inside schema/ and rendering/
 How it behaves for the user:
   Prints clear per-file errors and exits 1 on failure, or prints a concise OK summary
   and exits 0 when every check passes.

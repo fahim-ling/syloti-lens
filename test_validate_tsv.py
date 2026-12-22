@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-test_validate_tsv.py — Unit tests for validate_tsv.py (syloti-nagri-lab-db).
+test_validate_tsv.py — Unit tests for validate_tsv.py (syloti-lens-db).
 
 What it does:
   Tests empty valid headers, valid linked rows, filler rejection, duplicate IDs,
