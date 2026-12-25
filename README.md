@@ -107,7 +107,7 @@ python3 -m unittest test_validate_tsv.py
 ## 5. Contributing & License
 
 - Found a broken Syloti Nagri conjunct, matra reorder, or missing glyph? Open an issue or PR inside `rendering/` (`Apache License 2.0`).
-- Have verified *Puthi* citations or feedback on historical punctuation behavior? Reach out via [GitHub Issues](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Ffahim-ling%2Fsyloti-lens%2Fissues) or email `contact.fahim.ling@gmail.com`.
+- Have verified *Puthi* citations or feedback on historical punctuation behavior? Reach out via [GitHub Issues](https://github.com/fahim-ling/syloti-lens/issues) or email `contact.fahim.ling@gmail.com`.
 
 ### License
 - **Track 1 (`schema/` & research documentation):** [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) (credit **Fahim Ahmed / `fahim-ling`**).
